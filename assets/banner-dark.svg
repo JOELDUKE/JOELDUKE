@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="40%" stop-color="#0d1b2a"/>
+      <stop offset="100%" stop-color="#1b2838"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- Subtle center glow -->
+  <ellipse cx="600" cy="140" rx="400" ry="120" fill="url(#glow)"/>
+
+  <!-- Horizontal grid lines -->
+  <line x1="0" y1="60" x2="1200" y2="60" stroke="#1e3a5f" stroke-width="0.5" opacity="0.2"/>
+  <line x1="0" y1="120" x2="1200" y2="120" stroke="#1e3a5f" stroke-width="0.5" opacity="0.2"/>
+  <line x1="0" y1="180" x2="1200" y2="180" stroke="#1e3a5f" stroke-width="0.5" opacity="0.2"/>
+  <line x1="0" y1="240" x2="1200" y2="240" stroke="#1e3a5f" stroke-width="0.5" opacity="0.2"/>
+
+  <!-- Vertical grid lines -->
+  <line x1="200" y1="0" x2="200" y2="300" stroke="#1e3a5f" stroke-width="0.5" opacity="0.1"/>
+  <line x1="400" y1="0" x2="400" y2="300" stroke="#1e3a5f" stroke-width="0.5" opacity="0.1"/>
+  <line x1="600" y1="0" x2="600" y2="300" stroke="#1e3a5f" stroke-width="0.5" opacity="0.1"/>
+  <line x1="800" y1="0" x2="800" y2="300" stroke="#1e3a5f" stroke-width="0.5" opacity="0.1"/>
+  <line x1="1000" y1="0" x2="1000" y2="300" stroke="#1e3a5f" stroke-width="0.5" opacity="0.1"/>
+
+  <!-- Accent line under heading -->
+  <rect x="250" y="175" width="700" height="1.5" fill="url(#accent-line)"/>
+
+  <!-- Main heading -->
+  <text x="600" y="145" text-anchor="middle" fill="#e6edf3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="12">JOEL DUKE</text>
+
+  <!-- Tagline -->
+  <text x="600" y="218" text-anchor="middle" fill="#00d4ff" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="6">COMPUTER SCIENCE · SOFTWARE ENGINEERING · AI</text>
+
+  <!-- Corner brackets — top left -->
+  <line x1="30" y1="30" x2="80" y2="30" stroke="#00d4ff" stroke-width="1.5" opacity="0.4"/>
+  <line x1="30" y1="30" x2="30" y2="80" stroke="#00d4ff" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Corner brackets — top right -->
+  <line x1="1120" y1="30" x2="1170" y2="30" stroke="#00d4ff" stroke-width="1.5" opacity="0.4"/>
+  <line x1="1170" y1="30" x2="1170" y2="80" stroke="#00d4ff" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Corner brackets — bottom left -->
+  <line x1="30" y1="270" x2="80" y2="270" stroke="#00d4ff" stroke-width="1.5" opacity="0.4"/>
+  <line x1="30" y1="220" x2="30" y2="270" stroke="#00d4ff" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Corner brackets — bottom right -->
+  <line x1="1120" y1="270" x2="1170" y2="270" stroke="#00d4ff" stroke-width="1.5" opacity="0.4"/>
+  <line x1="1170" y1="220" x2="1170" y2="270" stroke="#00d4ff" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Accent dots — bottom left cluster -->
+  <circle cx="150" cy="265" r="2" fill="#00d4ff" opacity="0.3"/>
+  <circle cx="165" cy="265" r="2" fill="#00d4ff" opacity="0.5"/>
+  <circle cx="180" cy="265" r="2" fill="#00d4ff" opacity="0.7"/>
+
+  <!-- Accent dots — bottom right cluster -->
+  <circle cx="1020" cy="265" r="2" fill="#00d4ff" opacity="0.7"/>
+  <circle cx="1035" cy="265" r="2" fill="#00d4ff" opacity="0.5"/>
+  <circle cx="1050" cy="265" r="2" fill="#00d4ff" opacity="0.3"/>
+</svg>
